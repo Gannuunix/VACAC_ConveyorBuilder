@@ -1,0 +1,45 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Builds go in the zipped release, not the repo
+[Bb]uilds/
+[Bb]uild/
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+.DS_Store
+Thumbs.db
+
+# Crash reports
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+
+# Local automation helpers (not part of the submission)
+vacac_autorun*
+vacac_play.png
+Assets/VACAC/Scripts/Editor/VACACAutoRun.cs
+Assets/VACAC/Scripts/Editor/VACACAutoRun.cs.meta
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# The provided VACAC models (~886 MB, files over GitHub's 100 MB limit) are not committed.
+# Import the provided VACAC .unitypackage to restore them (asset GUIDs are preserved).
+Assets/VACAC/BOUTIQUE/
+Assets/VACAC/BOUTIQUE.meta
