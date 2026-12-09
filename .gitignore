@@ -43,3 +43,9 @@ Assets/VACAC/Scripts/Editor/VACACAutoRun.cs.meta
 # Import the provided VACAC .unitypackage to restore them (asset GUIDs are preserved).
 Assets/VACAC/BOUTIQUE/
 Assets/VACAC/BOUTIQUE.meta
+Assets/VACAC/Scripts/Editor/VACACDemoDirector.cs
+Assets/VACAC/Scripts/Demo/
+Assets/VACAC/Scripts/Demo.meta
+Assets/VACAC/Scripts/Editor/VACACDemoDirector.cs.meta
+Recordings/
+vacac_stop_recording.txt

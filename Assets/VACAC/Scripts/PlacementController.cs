@@ -217,6 +217,12 @@ namespace VACAC
             }
         }
 
+        public void Select(Conveyor c)
+        {
+            CancelPlacing();
+            Selected = c;
+        }
+
         public void DeleteSelected()
         {
             if (Selected == null) return;
