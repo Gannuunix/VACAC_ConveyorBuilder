@@ -4,9 +4,9 @@
 
 A modular conveyor system built in Unity from the provided VACAC conveyor models. You pick a conveyor from a palette, place it into the environment, snap conveyors together into continuous lines, and watch boxes and cans move along them in real time.
 
-- **GitHub:** <ADD YOUR PUBLIC REPO LINK HERE>
+- **GitHub:** https://github.com/Gannuunix/VACAC_ConveyorBuilder
 - **Video demo:** <ADD VIDEO LINK OR FILE NAME HERE>
-- **Build:** `Builds/Windows/VACAC_ConveyorBuilder.exe` (inside the zipped release)
+- **Build:** `VACAC_ConveyorBuilder_Windows.zip` → unzip and run `VACAC_ConveyorBuilder.exe` (Windows 64-bit)
 
 ---
 
